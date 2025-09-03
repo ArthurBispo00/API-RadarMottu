@@ -20,6 +20,8 @@ from sqlalchemy.orm import Session
 
 from sqlalchemy import text
 
+from pydantic import BaseModel
+
 from starlette.websockets import WebSocketState
  
 from . import models, schemas
