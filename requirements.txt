@@ -7,10 +7,12 @@ cryptography==45.0.6
 ecdsa==0.19.1
 fastapi==0.116.1
 greenlet==3.2.4
+gunicorn==23.0.0
 h11==0.16.0
 httptools==0.6.4
 idna==3.10
 numpy==2.3.2
+packaging==25.0
 paho-mqtt==2.1.0
 passlib==1.7.4
 pyasn1==0.6.1
